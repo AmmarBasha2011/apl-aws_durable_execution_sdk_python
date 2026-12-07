@@ -1,0 +1,20 @@
+{
+  "name": "aws_durable_execution_sdk_python",
+  "package": "aws-durable-execution-sdk-python",
+  "version": "1.0.0",
+  "title": "مكتبة aws_durable_execution_sdk_python — مكتبة aws_durable_execution_sdk_python للغة APL للغة APL",
+  "description": "مكتبة aws_durable_execution_sdk_python للغة APL. كلمات عربية للغة APL تلف حزمة aws_durable_execution_sdk_python.",
+  "entry": "aws_durable_execution_sdk_python_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aws-durable-execution-sdk-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aws_durable_execution_sdk_python"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aws_durable_execution_sdk_python"
+}
