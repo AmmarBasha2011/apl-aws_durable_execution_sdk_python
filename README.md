@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة aws_durable_execution_sdk_python للغة APL
 
 مكتبة aws_durable_execution_sdk_python للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aws_durable_execution_sdk_python`.
